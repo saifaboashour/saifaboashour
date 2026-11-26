@@ -19,6 +19,8 @@ Alongside software engineering, I conduct independent cyber threat intelligence 
 
 My research interests include adversary infrastructure, passive OSINT, indicator validation, threat actor analysis, reverse engineering and intelligence automation. I focus on evidence-based analysis, reproducible methodology and clear confidence assessments.
 
+**[CTI research publications and methodology](https://github.com/saifaboashour/cti-research)**
+
 ## 🚀 Selected work
 
 | Project | My contribution | Stack / focus |
