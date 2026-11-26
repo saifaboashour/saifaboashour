@@ -1,10 +1,12 @@
 # Hi, I'm Seif 👋
 
-**Full-Stack Software Engineer | Node.js · NestJS · React · Next.js · TypeScript | Flutter**
+**Senior Software Engineer | Full-Stack & Mobile Development | Independent CTI Researcher**
 
 I'm a software engineer based in Jordan with 6+ years of experience building mobile applications and delivering software across the stack. My work includes backend APIs, responsive web interfaces, relational and NoSQL databases, integrations, deployment, and production troubleshooting.
 
 I work across **full-stack and mobile engineering**: from designing APIs and database models to building user interfaces, integrating services, and shipping applications. I've also collaborated closely with backend teams to investigate and resolve production issues.
+
+Alongside software engineering, I conduct independent cyber threat intelligence research, with a particular interest in the Middle East. I'm curious about how systems work, how they break, and how they can be built better.
 
 ## 🛠️ Technical toolkit
 
@@ -13,7 +15,9 @@ I work across **full-stack and mobile engineering**: from designing APIs and dat
 - **Mobile:** Flutter, Dart, Swift, Kotlin
 - **Data:** PostgreSQL, MySQL, MongoDB, Firestore, SQLite, Supabase
 - **Infrastructure & delivery:** Docker, Docker Compose, Linux/VPS, Nginx, Apache, PM2, CI/CD, GitHub Actions, Azure DevOps
-- **Additional interests:** Cyber threat intelligence, OSINT, reverse engineering
+## 🛡️ Cyber threat intelligence
+
+My research interests include adversary infrastructure, passive OSINT, indicator validation, threat actor analysis, reverse engineering and intelligence automation. I focus on evidence-based analysis, reproducible methodology and clear confidence assessments.
 
 ## 🚀 Selected work
 
@@ -30,7 +34,7 @@ Some work is proprietary or maintained in private repositories. I can discuss te
 
 **[View my portfolio](https://saifaboashour.github.io/flutter-portfolio/)** · [Portfolio source](https://github.com/saifaboashour/flutter-portfolio)
 
-The live site currently emphasizes my mobile work; I am expanding it to showcase my full-stack projects and backend experience.
+The portfolio showcases selected mobile and full-stack projects. I'm available for independent software development projects and technical partnerships.
 
 ## 📫 Contact
 
